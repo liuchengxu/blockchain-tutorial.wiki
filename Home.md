@@ -1,10 +1,13 @@
 <h1 align="center">Opinioned Blockchain Reading List</h1>
 <p align="center">A collection of blockchain resources.</p>
 
-## Cryptography
+## [General](General)
 
-- [Faster Bulletproofs with Ristretto & AVX2](https://blog.chain.com/faster-bulletproofs-with-ristretto-avx2-29450b4490cd)
-- [Hash-based Signatures: An illustrated Primer](https://blog.cryptographyengineering.com/2018/04/07/hash-based-signatures-an-illustrated-primer/)
+## [Consensus](Consensus)
+
+## [Cryptography](Cryptography)
+
+## [Web3](Web3)
 
 ## Interoperability
 
@@ -22,15 +25,13 @@
 - https://bitcoin.stackexchange.com/questions/786/is-the-timestamp-in-the-genesis-block-relevant
 - https://github.com/ZtesoftCS/go-ethereum-code-analysis
 
+## Ethereum
+
+- [Getting Deep Into EVM: How Ethereum Works Backstage](https://hackernoon.com/getting-deep-into-evm-how-ethereum-works-backstage-ac7efa1f0015)
+
 ## Governance
 
 - [Blockchains should not be democracies](https://haseebq.com/blockchains-should-not-be-democracies/)
-
-## Web3
-
-- [Ultimate Guide to Convert a Web App To a Decentralized App Dapp](https://medium.com/@merunasgrincalaitis/ultimate-guide-to-convert-a-web-app-to-a-decentralized-app-dapp-f6112a079509)
-- [Web3 Design Principles](https://medium.com/@lyricalpolymath/web3-design-principles-f21db2f240c1)
-- [Making Sense of Web 3](https://medium.com/l4-media/making-sense-of-web-3-c1a9e74dcae)
 
 ## Scaling
 
@@ -64,3 +65,7 @@
 - [ON PROFITABILITY OF SELFISH MINING](https://webusers.imj-prg.fr/~ricardo.perez-marco/publications/articles/OnSelfishMining20.pdf)
 
 - [multisignature vs threshold signature](https://cointelegraph.com/news/threshold-signatures-are-a-significant-milestone-in-bitcoin-security)
+
+### Other recommandations
+
+- https://github.com/bftfio/bftfio.github.io
