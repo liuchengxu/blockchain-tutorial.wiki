@@ -28,6 +28,7 @@
 ## Ethereum
 
 - [Getting Deep Into EVM: How Ethereum Works Backstage](https://hackernoon.com/getting-deep-into-evm-how-ethereum-works-backstage-ac7efa1f0015)
+- [MEV in eth2 - an early exploration](https://hackmd.io/@flashbots/mev-in-eth2)
 
 ## Governance
 
